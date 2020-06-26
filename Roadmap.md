@@ -7,4 +7,5 @@ In no particular order...
 * Support more formats
 * Possibly add video formats?
 * Support multiple platforms
+* Snazzy splash screen
  
