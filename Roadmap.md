@@ -1,0 +1,9 @@
+# Roadmap:
+
+In no particular order...
+
+* Add multiple files at once
+* Sort out various quirks
+* Support more formats
+* Possibly add video formats?
+ 
