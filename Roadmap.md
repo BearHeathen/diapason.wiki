@@ -8,4 +8,5 @@ In no particular order...
 * Possibly add video formats?
 * Support multiple platforms
 * Snazzy splash screen
+* Skip to next selection
  
