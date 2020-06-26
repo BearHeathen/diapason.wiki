@@ -6,4 +6,5 @@ In no particular order...
 * Sort out various quirks
 * Support more formats
 * Possibly add video formats?
+* Support multiple platforms
  
